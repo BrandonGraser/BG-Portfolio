@@ -49,8 +49,8 @@ export default function FuturehoodCaseStudy() {
           <h1>Futurehood</h1>
         </div>
         <div className="bayou-copy">
-          <p>“A better future starts with justice.” Futurehood brings that message to four parts of everyday life — childhood, neighborhood, womanhood and livelihood.</p>
-          <p>Each name needed to stand on its own on a poster and still feel like part of the same campaign. The starting point was the ending they all share.</p>
+          <p>I led the development of the brand identity for Futurehood, The Just Trust’s sister company, from concept through final delivery.</p>
+          <p>I designed the logo, chose the typefaces, and developed a color palette that gives each of Futurehood’s four themes its own look. I also created brand guidelines and launch templates so the team could put the identity to work.</p>
         </div>
       </section>
       <div className={styles.gallery}>
