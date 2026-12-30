@@ -1,0 +1,81 @@
+.heading h1 { font-size: min(9vw, 11rem); line-height: .91; }
+.heading + div small { display: block; color: #605d58; line-height: 1.45; }
+.heading + div a { text-decoration: underline; }
+.work {
+  --pine: #00373d;
+  --cream: #faf6ec;
+  --sun: #ffa400;
+  color: var(--pine);
+  margin: 3vw auto;
+  width: min(94vw, 1764px);
+  container-type: inline-size;
+}
+.work section { margin-bottom: 2cqw; }
+.work h2 {
+  font: 400 6cqw/.98 Georgia, serif;
+  letter-spacing: -.055em;
+  margin: 0;
+}
+.work span { font: 600 1cqw/1.3 Arial, sans-serif; letter-spacing: .16em; text-transform: uppercase; }
+.work p { font-size: 1.6cqw; line-height: 1.4; margin: 0; }
+.logo { width: 18cqw; height: auto; }
+.hero { background: var(--cream); }
+.hero div { display: flex; align-items: center; justify-content: space-between; padding: 3cqw 5cqw; }
+.hero h2 { font-size: 11cqw; padding: 1cqw 0 4cqw; text-align: center; }
+.hero > img { display: block; width: 100%; height: auto; }
+.ads, .print { display: flex; justify-content: center; background: var(--pine); gap: 2cqw; padding: 7cqw 5cqw; }
+.ads div {
+  width: 28cqw;
+  aspect-ratio: 4/5;
+  padding: 2.3cqw;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+.ads img { width: 4cqw; height: auto; margin-bottom: auto; }
+.ads h2 { font-size: 3.6cqw; margin-bottom: 2cqw; text-wrap: balance; }
+.deck { display: grid; grid-template-columns: 43% 57%; background: var(--cream); }
+.deck > div:first-child { padding: 5cqw; }
+.deck h2 { margin: 8cqw 0 2cqw; font-size: 7.5cqw; }
+.deck .logo { margin-top: 9cqw; width: 14cqw; }
+.fairway { background: url(/work/desert-horizons/course.webp) center / cover; }
+.print { background: #e6dece; padding: 10cqw 0; gap: 0; }
+.print div {
+  width: 41cqw;
+  padding: 3cqw;
+  aspect-ratio: 1.5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--cream);
+  box-shadow: 0 1.8cqw 3cqw #43362238;
+  transform: rotate(4deg) translateY(2cqw);
+}
+.print div:first-child {
+  transform: rotate(-6deg) translateY(-2cqw);
+  background: var(--sun) url(/work/desert-horizons/sun.webp) 16cqw 7cqw / 34cqw auto no-repeat;
+}
+.print .logo { width: 12cqw; }
+.print div:last-child h2 { font-size: 4cqw; margin-top: 2cqw; }
+.print p { font-size: 1.4cqw; max-width: 29cqw; }
+@media(max-width: 760px) {
+  .heading h1 { font-size: 18vw; }
+  .work span { font-size: 2cqw; }
+  .hero .logo { width: 27cqw; }
+  .hero div { padding-block: 6cqw; }
+  .ads, .print { flex-direction: column; align-items: center; gap: 6cqw; }
+  .ads div { width: 78cqw; padding: 6cqw; }
+  .ads img { width: 11cqw; }
+  .ads h2, .print h2 { font-size: 10cqw; margin-bottom: 5cqw; }
+  .deck { grid-template-columns: 1fr; }
+  .deck h2 { font-size: 12cqw; }
+  .deck p { font-size: 4cqw; max-width: 72cqw; }
+  .deck .logo, .print .logo { width: 25cqw; }
+  .fairway { height: 50cqw; }
+  .print div { width: 78cqw; padding: 6cqw; }
+  .print div:first-child { background-position: 33cqw 14cqw; background-size: 65cqw; }
+  .print div:last-child h2 { font-size: 8cqw; }
+  .print p { font-size: 3cqw; max-width: 62cqw; }
+}

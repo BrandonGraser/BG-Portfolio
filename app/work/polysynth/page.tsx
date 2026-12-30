@@ -31,7 +31,7 @@ export default function PolysynthCaseStudy() {
       <SiteHeader />
       <section className="bayou-intro">
         <div className="bayou-heading">
-          <span>05 · Identity concept / campaign system</span>
+          <span>06 · Identity concept / campaign system</span>
           <h1>Polysynth</h1>
         </div>
         <div className="bayou-copy">

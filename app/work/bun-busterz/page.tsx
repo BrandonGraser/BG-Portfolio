@@ -38,7 +38,7 @@ export default function BunBusterzCaseStudy() {
       <SiteHeader />
       <section className="bayou-intro">
         <div className="bayou-heading">
-          <span>06 · Brand identity / restaurant experience</span>
+          <span>07 · Brand identity / restaurant experience</span>
           <h1>Bun Busterz</h1>
         </div>
         <div className="bayou-copy">
