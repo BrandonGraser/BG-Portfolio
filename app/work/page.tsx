@@ -3,13 +3,13 @@ import Link from "next/link";
 import SiteHeader from "../components/SiteHeader";
 
 const projects = [
-  { number: "01", title: "Futurehood", type: "Brand identity / art direction", format: "landscape", href: "/work/futurehood", image: "/work/thumbnails/futurehood.webp", alt: "Futurehood wordmark over a circle of joined hands" },
+  { number: "01", title: "Futurehood", type: "Brand identity / art direction", format: "landscape", href: "/work/futurehood", image: "/work/thumbnails/futurehood.jpg", alt: "Futurehood wordmark over a circle of joined hands" },
   { number: "02", title: "COCOON — Yeat", type: "EP cover / photo and video editing", format: "square", href: "/work/cocoon", image: "/work/cocoon/cover.png", alt: "Yeat’s COCOON EP cover with a figure pressing against a translucent surface" },
-  { number: "03", title: "The Bayou", type: "Social campaign / food photography", format: "portrait", href: "/work/the-bayou", image: "/work/thumbnails/the-bayou.webp" },
-  { number: "04", title: "Polysynth", type: "Identity concept / campaign system", format: "square", href: "/work/polysynth", image: "/work/thumbnails/polysynth.webp", alt: "Polysynth identity system with geometric P mark and oversized wordmark" },
+  { number: "03", title: "The Bayou", type: "Social campaign / food photography", format: "portrait", href: "/work/the-bayou", image: "/work/the-bayou/chickn.png" },
+  { number: "04", title: "Polysynth", type: "Identity concept / campaign system", format: "square", href: "/work/polysynth", image: "/work/polysynth/work-thumbnail.png", alt: "Polysynth identity system with geometric P mark and oversized wordmark" },
   { number: "05", title: "Bun Busterz", type: "Brand identity / restaurant experience", format: "square", href: "/work/bun-busterz", image: "/work/thumbnails/bun-busterz.webp", alt: "Bun Busterz logo on a black background" },
   { number: "06", title: "Illumitati", type: "Web design / interactive experience", format: "landscape", href: "/work/illumitati", image: "/work/thumbnails/illumitati.webp", alt: "Illumitati website designed as a nostalgic computer desktop" },
-  { number: "07", title: "Veyra", type: "Brand identity / packaging system", format: "portrait", href: "/work/veyra", image: "/work/thumbnails/veyra.webp", alt: "Veyra haircare collection in colorful sculptural packaging" },
+  { number: "07", title: "Veyra", type: "Brand identity / packaging system", format: "portrait", href: "/work/veyra", image: "/work/veyra/product-range.webp", alt: "Veyra haircare collection in colorful sculptural packaging" },
   { number: "08", title: "Music Merchandise", type: "Apparel / production design", format: "wide" },
   { number: "09", title: "Alamar", type: "Email campaigns / digital design", format: "portrait" },
   { number: "10", title: "Selected Identities", type: "Brand systems / identity", format: "landscape" },
@@ -23,7 +23,7 @@ export default function WorkPage() {
           <article className={`portfolio-tile tile-${project.format}`} key={project.title}>
             {project.image ? (
               <Link className="tile-project-link" href={project.href ?? "/work"} aria-label={`View ${project.title} case study`}>
-                <Image className="tile-project-image" src={project.image} alt={project.alt ?? `${project.title} project cover`} fill priority={index === 0} quality={75} sizes="(max-width: 760px) 100vw, (max-width: 980px) 50vw, 33vw" />
+                <Image className="tile-project-image" src={project.image} alt={project.alt ?? `${project.title} project cover`} fill priority={index === 0} unoptimized />
                 <div className="tile-caption"><span>{project.number}</span><h1>{project.title}</h1><p>{project.type}</p></div>
               </Link>
             ) : (
