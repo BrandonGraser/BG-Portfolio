@@ -1,5 +1,5 @@
 .heading h1 {
-  font-size: min(9vw, 11rem);
+  font-size: min(7.8vw, 10rem);
   line-height: .92;
 }
 
@@ -19,18 +19,6 @@
 }
 
 @media (max-width: 760px) {
-  .heading h1 { font-size: 19vw; }
+  .heading h1 { font-size: 16vw; }
   .gallery { grid-template-columns: 1fr; }
-}
-
-.motion {
-  grid-column: 1 / -1;
-  display: grid;
-  place-items: center;
-  padding: clamp(24px, 5vw, 80px) 0;
-  background: #050600;
-}
-
-.motion img {
-  max-width: 520px;
 }

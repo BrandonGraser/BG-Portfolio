@@ -3,7 +3,8 @@ import Link from "next/link";
 import SiteHeader from "../../components/SiteHeader";
 import styles from "./page.module.css";
 
-const title = "COCOON — Yeat — Brandon Graser";
+const projectName = '"COCOON" - Yeat';
+const title = `${projectName} — Brandon Graser`;
 const description = "Cover art, photo editing, and video editing for Yeat’s COCOON.";
 
 export const metadata = {
@@ -24,7 +25,7 @@ export default function CocoonCaseStudy() {
       <section className="bayou-intro">
         <div className={`bayou-heading ${styles.heading}`}>
           <span>02 · EP cover / photo and video editing</span>
-          <h1>COCOON<br />Yeat</h1>
+          <h1>{projectName}</h1>
         </div>
         <div className="bayou-copy">
           <p>Within three days of joining the project, I designed and delivered the cover art for Yeat’s <em>COCOON</em> EP.</p>
@@ -37,9 +38,6 @@ export default function CocoonCaseStudy() {
             <Image src={`/work/cocoon/${file}`} alt={alt} width={1000} height={1000} priority={index === 0} unoptimized />
           </a>
         ))}
-        <a className={styles.motion} href="/work/cocoon/rollout.gif">
-          <Image src="/work/cocoon/rollout.gif" alt="Animated rollout clip of a hooded figure in a white vest against a dark background." width={260} height={137} unoptimized />
-        </a>
       </section>
       <div className="simple-footer"><span>© 2026 Brandon Graser</span><Link href="/work">Back to work</Link></div>
     </main>
