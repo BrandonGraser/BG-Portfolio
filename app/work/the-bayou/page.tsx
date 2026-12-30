@@ -24,7 +24,7 @@ export default function BayouCaseStudy() {
       <SiteHeader />
       <section className="bayou-intro">
         <div className="bayou-heading">
-          <span>01 · Social campaign / food photography</span>
+          <span>03 · Social campaign / food photography</span>
           <h1>The Bayou</h1>
         </div>
         <div className="bayou-copy">
