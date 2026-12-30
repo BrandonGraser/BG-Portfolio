@@ -108,7 +108,7 @@ footer>span { font-size:12px; }.email { display:block; font-size:clamp(6rem,17vw
 .tile-caption{position:absolute;inset:auto 0 0;padding:65px 24px 20px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72));opacity:0;transition:opacity .25s ease}.portfolio-tile:hover .tile-caption{opacity:1}.tile-caption span{font-size:10px}.tile-caption h1{margin:5px 0 2px;font-size:26px;font-weight:500}.tile-caption p{margin:0;font-size:11px}
 .tile-project-link{position:absolute;inset:0;display:block}.tile-project-image{object-fit:cover;transition:transform .6s cubic-bezier(.16,1,.3,1)}.portfolio-tile:hover .tile-project-image{transform:scale(1.025)}
 .simple-footer{min-height:78px;padding:20px 3.2vw;display:flex;justify-content:space-between;align-items:end;font-size:11px;border-top:1px solid #bbb}.simple-footer a{text-decoration:underline}
-.about-hero{position:relative;overflow:hidden;padding:16px 3.2vw 0}.about-hero h1{position:relative;z-index:0;margin:30px 0 0;font-family:Impact,"Arial Narrow",sans-serif;color:var(--ink);font-size:23.5vw;line-height:.78;letter-spacing:-.055em;font-weight:900;white-space:nowrap;transform:scaleX(1.11);transform-origin:left top;width:90.1%}
+.about-hero{position:relative;overflow-x:clip;padding:16px 3.2vw 2vw}.about-hero h1{position:relative;z-index:0;margin:30px 0 0;font-family:Impact,"Arial Narrow",sans-serif;color:var(--ink);font-size:23.5vw;line-height:.78;letter-spacing:-.055em;font-weight:900;white-space:nowrap;transform:scaleX(1.11);transform-origin:left top;width:90.1%}
 
 
 
