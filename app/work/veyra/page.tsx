@@ -37,7 +37,7 @@ export default function VeyraCaseStudy() {
       <SiteHeader />
       <section className="bayou-intro">
         <div className="bayou-heading">
-          <span>09 · {projectYears["/work/veyra"]} · Brand identity / packaging system</span>
+          <span>08 · {projectYears["/work/veyra"]} · Brand identity / packaging system</span>
           <h1>Veyra</h1>
         </div>
         <div className="bayou-copy">

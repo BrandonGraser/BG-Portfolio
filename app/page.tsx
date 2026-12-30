@@ -16,10 +16,10 @@ export default function Home() {
           <div className="collage-card collage-three collage-image"><img src="/home/home-football.webp" alt="" /></div>
           <div className="collage-card collage-four collage-image"><img src="/home/home-fall-fiesta.webp" alt="" /></div>
           <div className="collage-card collage-five collage-image"><img src="/home/home-kawaii.webp" alt="" /></div>
-          <div className="collage-card collage-six"><span>Image placeholder</span><small>Detail / portrait</small></div>
-          <div className="collage-card collage-seven"><span>Image placeholder</span><small>Packaging / wide</small></div>
-          <div className="collage-card collage-eight"><span>Image placeholder</span><small>Type study / tall</small></div>
-          <div className="collage-card collage-nine"><span>Image placeholder</span><small>Motion / square</small></div>
+          <div className="collage-card collage-six collage-image"><img src="/work/the-bayou/bourbon-berries.jpg" alt="" /></div>
+          <div className="collage-card collage-seven collage-image"><img src="/work/futurehood/cover.webp" alt="" /></div>
+          <div className="collage-card collage-eight collage-image"><img src="/work/veyra/product-range.webp" alt="" /></div>
+          <div className="collage-card collage-nine collage-image"><img src="/work/cocoon/cover.png" alt="" /></div>
         </div>
       </section>
     </main>

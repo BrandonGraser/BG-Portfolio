@@ -11,8 +11,7 @@ const projects = [
   { number: "05", title: "The Bayou", type: "Social campaign / food photography", format: "portrait", href: "/work/the-bayou", image: "/work/the-bayou/chickn.png" },
   { number: "06", title: "Polysynth", type: "Identity concept / campaign system", format: "square", href: "/work/polysynth", image: "/work/polysynth/work-thumbnail.png", alt: "Polysynth identity system with geometric P mark and oversized wordmark" },
   { number: "07", title: "Bun Busterz", type: "Brand identity / restaurant experience", format: "square", href: "/work/bun-busterz", image: "/work/thumbnails/bun-busterz.webp", alt: "Bun Busterz logo on a black background" },
-  { number: "08", title: "Illumitati", type: "Web design / interactive experience", format: "landscape", href: "/work/illumitati", image: "/work/thumbnails/illumitati.webp", alt: "Illumitati website designed as a nostalgic computer desktop" },
-  { number: "09", title: "Veyra", type: "Brand identity / packaging system", format: "portrait", href: "/work/veyra", image: "/work/veyra/product-range.webp", alt: "Veyra haircare collection in colorful sculptural packaging" },
+  { number: "08", title: "Veyra", type: "Brand identity / packaging system", format: "portrait", href: "/work/veyra", image: "/work/veyra/product-range.webp", alt: "Veyra haircare collection in colorful sculptural packaging" },
 ];
 
 export default function WorkPage() {
