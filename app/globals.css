@@ -11,12 +11,13 @@ a { color:inherit; text-decoration:none; }
 nav { display:flex; gap:34px; font-size:14px; }
 nav a, .footer-row a { border-bottom:1px solid transparent; transition:border-color .2s ease; }
 nav a:hover, .footer-row a:hover { border-color:currentColor; }
-.home-page { min-height:1100px; overflow-x:hidden; }
-.hero { min-height:1100px; position:relative; overflow:hidden; padding:16px 3.2vw 80px; }
+.home-page { min-height:100svh; overflow-x:hidden; }
+.hero { position:relative; overflow:hidden; padding:16px 3.2vw 0; }
 .eyebrow-row,.section-kicker { display:flex; justify-content:space-between; color:#8d8983; font-size:12px; letter-spacing:.01em; }
 .eyebrow-row { font-family:"Archivo Variable","Helvetica Neue",Helvetica,Arial,sans-serif; font-size:16px; font-weight:400; letter-spacing:normal; line-height:normal; }
-.hero h1 { position:relative; z-index:2; margin:30px 0 0; font-family:Impact,"Arial Narrow",sans-serif; font-size:23.5vw; line-height:.78; letter-spacing:-.055em; font-weight:900; white-space:nowrap; transform:scaleX(1.16); transform-origin:left top; width:86.2%; }
-.hero-collage { position:absolute; inset:300px 0 auto; height:690px; pointer-events:none; }
+.hero h1 { margin:30px 0 0; font-family:Impact,"Arial Narrow",sans-serif; font-weight:900; letter-spacing:-.037em; }
+.hero h1 svg { display:block; width:100%; fill:currentColor; overflow:visible; }
+.hero-collage { position:relative; margin:-1vw -3.2vw 0; height:44vw; pointer-events:none; }
 .collage-card { position:absolute; z-index:3; overflow:hidden; box-shadow:0 18px 42px rgba(15,10,8,.12); background:#d8d4cc; border:1px solid rgba(22,19,18,.25); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; color:#66615b; text-transform:uppercase; letter-spacing:.14em; transform:rotate(var(--rotate)); }
 .collage-card:nth-child(2n) { background:#cbc7bf; }
 .collage-card:nth-child(3n) { background:#e3dfd7; }
@@ -26,20 +27,20 @@ nav a:hover, .footer-row a:hover { border-color:currentColor; }
 .collage-card.collage-image { height:auto; background:transparent; }
 .collage-image::before { display:none; }
 .collage-image img { display:block; width:100%; height:auto; }
-.collage-one { --rotate:-3deg; width:17vw; height:390px; left:1vw; top:92px; animation:collage-enter 1.15s cubic-bezier(.16,1,.3,1) .05s both,float-a 7.4s ease-in-out 1.2s infinite; --entry-x:-48vw; --entry-y:22vh; }
-.collage-two { --rotate:1.5deg; width:26vw; height:255px; left:15vw; top:154px; animation:collage-enter 1.1s cubic-bezier(.16,1,.3,1) .16s both,float-b 8.6s ease-in-out 1.26s infinite; --entry-x:-12vw; --entry-y:70vh; }
-.collage-three { --rotate:-1.3deg; width:15vw; height:335px; left:39vw; top:276px; animation:collage-enter 1.2s cubic-bezier(.16,1,.3,1) .28s both,float-c 7.8s ease-in-out 1.48s infinite; --entry-x:0; --entry-y:72vh; }
-.collage-four { --rotate:2.6deg; width:14vw; height:405px; left:60vw; top:105px; animation:collage-enter 1.15s cubic-bezier(.16,1,.3,1) .1s both,float-a 9.2s ease-in-out 1.25s infinite; --entry-x:10vw; --entry-y:-55vh; }
-.collage-five { --rotate:-1.7deg; width:18vw; height:250px; right:1vw; top:324px; animation:collage-enter 1.18s cubic-bezier(.16,1,.3,1) .35s both,float-b 8s ease-in-out 1.53s infinite; --entry-x:48vw; --entry-y:35vh; }
-.collage-six { --rotate:3.5deg; z-index:1; width:10vw; height:245px; left:31vw; top:34px; animation:collage-enter 1.05s cubic-bezier(.16,1,.3,1) .22s both,float-c 6.8s ease-in-out 1.27s infinite; --entry-x:-20vw; --entry-y:-48vh; }
-.collage-seven { --rotate:-2deg; width:19vw; height:175px; left:47vw; top:24px; animation:collage-enter 1.15s cubic-bezier(.16,1,.3,1) .04s both,float-b 7.1s ease-in-out 1.19s infinite; --entry-x:0; --entry-y:-48vh; }
-.collage-eight { --rotate:3deg; width:12vw; height:315px; right:17vw; top:174px; animation:collage-enter 1.2s cubic-bezier(.16,1,.3,1) .24s both,float-c 9.5s ease-in-out 1.44s infinite; --entry-x:42vw; --entry-y:-18vh; }
-.collage-nine { --rotate:-2.4deg; width:13vw; height:210px; right:3vw; top:34px; animation:collage-enter 1.08s cubic-bezier(.16,1,.3,1) .14s both,float-a 7.7s ease-in-out 1.22s infinite; --entry-x:52vw; --entry-y:-42vh; }
+.collage-one { --rotate:-3deg; width:17vw; left:1vw; top:5vw; animation:collage-enter 1.15s cubic-bezier(.16,1,.3,1) .05s both,float-a 7.4s ease-in-out 1.2s infinite; --entry-x:-48vw; --entry-y:22vh; }
+.collage-two { --rotate:1.5deg; width:26vw; left:15vw; top:10vw; animation:collage-enter 1.1s cubic-bezier(.16,1,.3,1) .16s both,float-b 8.6s ease-in-out 1.26s infinite; --entry-x:-12vw; --entry-y:70vh; }
+.collage-three { --rotate:-1.3deg; width:15vw; left:39vw; top:17vw; animation:collage-enter 1.2s cubic-bezier(.16,1,.3,1) .28s both,float-c 7.8s ease-in-out 1.48s infinite; --entry-x:0; --entry-y:72vh; }
+.collage-four { --rotate:2.6deg; width:14vw; left:60vw; top:5vw; animation:collage-enter 1.15s cubic-bezier(.16,1,.3,1) .1s both,float-a 9.2s ease-in-out 1.25s infinite; --entry-x:10vw; --entry-y:-55vh; }
+.collage-five { --rotate:-1.7deg; width:18vw; right:1vw; top:19vw; animation:collage-enter 1.18s cubic-bezier(.16,1,.3,1) .35s both,float-b 8s ease-in-out 1.53s infinite; --entry-x:48vw; --entry-y:35vh; }
+.collage-six { --rotate:3.5deg; z-index:2; width:11vw; left:31vw; top:0vw; animation:collage-enter 1.05s cubic-bezier(.16,1,.3,1) .22s both,float-c 6.8s ease-in-out 1.27s infinite; --entry-x:-20vw; --entry-y:-48vh; }
+.collage-seven { --rotate:-2deg; width:19vw; left:47vw; top:1vw; animation:collage-enter 1.15s cubic-bezier(.16,1,.3,1) .04s both,float-b 7.1s ease-in-out 1.19s infinite; --entry-x:0; --entry-y:-48vh; }
+.collage-eight { --rotate:3deg; width:12vw; right:17vw; top:11vw; animation:collage-enter 1.2s cubic-bezier(.16,1,.3,1) .24s both,float-c 9.5s ease-in-out 1.44s infinite; --entry-x:42vw; --entry-y:-18vh; }
+.collage-nine { --rotate:-2.4deg; width:15vw; right:6vw; top:6vw; animation:collage-enter 1.08s cubic-bezier(.16,1,.3,1) .14s both,float-a 7.7s ease-in-out 1.22s infinite; --entry-x:52vw; --entry-y:-42vh; }
 
 @keyframes collage-enter { from { opacity:0; transform:translate(var(--entry-x),var(--entry-y)) rotate(var(--rotate)) scale(.92); } to { opacity:1; transform:translate(0,0) rotate(var(--rotate)) scale(1); } }
-@keyframes float-a { 0%,100% { translate:0 0; } 50% { translate:0 -18px; } }
-@keyframes float-b { 0%,100% { translate:0 0; } 45% { translate:8px -24px; } }
-@keyframes float-c { 0%,100% { translate:0 0; } 55% { translate:-7px -15px; } }
+@keyframes float-a { 0%,100% { translate:0 0; } 50% { translate:0 max(-18px,-2vw); } }
+@keyframes float-b { 0%,100% { translate:0 0; } 45% { translate:min(8px,1vw) max(-24px,-2.5vw); } }
+@keyframes float-c { 0%,100% { translate:0 0; } 55% { translate:max(-7px,-1vw) max(-15px,-1.8vw); } }
 .inner-page { min-height:100vh; }
 .page-intro { min-height:390px; padding:35px 3.2vw 55px; display:flex; flex-direction:column; justify-content:space-between; border-bottom:1px solid var(--line); }
 .page-intro>span { color:#8d8983; font-size:12px; }
@@ -95,7 +96,7 @@ footer>span { font-size:12px; }.email { display:block; font-size:clamp(6rem,17vw
 .contact-content .email { margin:auto 0; }
 
 @media (max-width:760px){
-  .site-header{height:62px}.site-header nav{gap:16px}.home-page{min-height:680px}.hero{min-height:calc(100svh - 62px)}.eyebrow-row span:last-child{display:none}.hero h1{font-size:23.5vw;margin-top:28px;transform:scaleX(1.17);width:85.5%}.hero-collage{top:210px;height:570px}.collage-card span{font-size:8px}.collage-card small{font-size:7px}.collage-one{width:35vw;height:235px;left:1vw;top:70px}.collage-two{width:48vw;height:150px;left:24vw;top:135px}.collage-three{width:38vw;height:220px;left:45vw;top:300px}.collage-four{width:28vw;height:260px;left:69vw;top:85px}.collage-five{width:46vw;height:150px;right:1vw;top:375px}.collage-six{width:22vw;height:150px;left:30vw;top:5px}.collage-seven{width:36vw;height:105px;left:49vw;top:0}.collage-eight{width:24vw;height:200px;right:16vw;top:220px}.collage-nine{width:25vw;height:135px;right:1vw;top:20px}.page-intro{min-height:260px}.about-intro{min-height:420px}.project-heading{grid-template-columns:35px 1fr}.project-heading p{grid-column:2;margin-top:15px}.command-tabs span:nth-child(n+3){display:none}.command-stats{grid-template-columns:1fr 1fr}.command-stats div:last-child{display:none}.command-grid{grid-template-columns:1fr}.metric-panel{min-height:300px}.case-study-copy{grid-template-columns:1fr;margin:50px 0 0}.project-grid{grid-template-columns:1fr}.project-card:nth-child(odd){border-right:0}.project-image{height:75vw;min-height:350px}.project-meta{grid-template-columns:32px 1fr}.project-meta p{grid-column:2;margin-top:6px}.about-grid{grid-template-columns:1fr;margin-left:0;gap:50px}.about-lead{margin:55px 0 75px}.footer-row{gap:15px;flex-wrap:wrap}.email{font-size:23vw}}
+  .site-header{height:62px}.site-header nav{gap:16px}.eyebrow-row span:last-child{display:none}.page-intro{min-height:260px}.about-intro{min-height:420px}.project-heading{grid-template-columns:35px 1fr}.project-heading p{grid-column:2;margin-top:15px}.command-tabs span:nth-child(n+3){display:none}.command-stats{grid-template-columns:1fr 1fr}.command-stats div:last-child{display:none}.command-grid{grid-template-columns:1fr}.metric-panel{min-height:300px}.case-study-copy{grid-template-columns:1fr;margin:50px 0 0}.project-grid{grid-template-columns:1fr}.project-card:nth-child(odd){border-right:0}.project-image{height:75vw;min-height:350px}.project-meta{grid-template-columns:32px 1fr}.project-meta p{grid-column:2;margin-top:6px}.about-grid{grid-template-columns:1fr;margin-left:0;gap:50px}.about-lead{margin:55px 0 75px}.footer-row{gap:15px;flex-wrap:wrap}.email{font-size:23vw}}
 
 /* Giobi-inspired subpage structures */
 .gallery-page,.about-page,.reference-contact{background:#fff;color:#111}
@@ -116,8 +117,21 @@ footer>span { font-size:12px; }.email { display:block; font-size:clamp(6rem,17vw
 @media (max-width:980px){.portfolio-wall{grid-template-columns:1fr 1fr}.portfolio-tile{min-height:48vw}}
 @media (max-width:760px){.portfolio-wall{grid-template-columns:1fr}.portfolio-tile{min-height:105vw}.tile-caption{opacity:1}.about-hero{min-height:720px}.about-hero h1{font-size:22.5vw}.about-collage{top:105px}.piece-one{width:38vw;height:220px;left:2vw;top:110px}.piece-two{width:31vw;height:180px;left:27vw;top:160px}.piece-three{width:39vw;height:255px;left:47vw;top:65px}.piece-four{width:38vw;height:220px;right:6vw;top:300px}.piece-five{width:35vw;height:170px;right:55vw;top:360px}.piece-six{width:24vw;height:110px;right:4vw;top:185px}.story-section{grid-template-columns:1fr;gap:40px;padding:55px 0}.contact-email{font-size:9.2vw;white-space:normal;margin-top:28px}.contact-layout{grid-template-columns:1fr;padding:10px 4.8vw 50px}.contact-form h1{margin-bottom:40px}.contact-collage{min-height:500px}.contact-one{width:45vw;height:230px}.contact-two{width:40vw;height:270px}.contact-three{width:48vw;height:230px;left:15vw;top:220px}.contact-four{width:20vw;height:180px;top:300px}.field-row{gap:12px}}
 
-@media (max-width:760px){.home-page{min-height:900px}.hero{min-height:838px}.hero h1{margin-top:38px}.about-hero h1{font-size:23.5vw;transform:scaleX(1.16);width:86.2%;margin-top:38px}.about-story{grid-template-columns:1fr;padding:65px 4vw 90px;gap:60px}.story-section{padding:0}.story-section h2{margin-bottom:28px}.story-section p,.number-list{font-size:1.1rem;line-height:1.2}}
-@media (max-width:760px){.collage-three.collage-image{width:28.5vw}.collage-five.collage-image{width:34.5vw}}
+@media (max-width:760px){.about-hero h1{font-size:23.5vw;transform:scaleX(1.16);width:86.2%;margin-top:38px}.about-story{grid-template-columns:1fr;padding:65px 4vw 90px;gap:60px}.story-section{padding:0}.story-section h2{margin-bottom:28px}.story-section p,.number-list{font-size:1.1rem;line-height:1.2}}
+@media (max-width:760px) {
+  .hero h1 { margin-top:24px; }
+  .eyebrow-row { font-size:clamp(12px,3.6vw,16px); }
+  .hero-collage { margin-top:4vw; height:146vw; }
+  .collage-one { width:35vw; left:3vw; top:10vw; }
+  .collage-two { width:53vw; left:22vw; top:37vw; }
+  .collage-three { width:35vw; left:4vw; top:69vw; }
+  .collage-four { width:32vw; left:66vw; top:27vw; }
+  .collage-five { width:40vw; right:3vw; top:94vw; }
+  .collage-six { width:26vw; left:32vw; top:0; }
+  .collage-seven { width:43vw; left:54vw; top:6vw; }
+  .collage-eight { width:30vw; right:7vw; top:59vw; }
+  .collage-nine { width:35vw; right:32vw; top:82vw; }
+}
 
 .about-story{gap:5vw;padding:42px 3.2vw 130px}
 

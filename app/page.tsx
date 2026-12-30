@@ -9,7 +9,11 @@ export default function Home() {
           <span>Brandon Graser — Graphic &amp; Web Designer</span>
           <span>Brand systems, campaigns &amp; digital products</span>
         </div>
-        <h1 id="hero-title">BRANDON</h1>
+        <h1 id="hero-title" aria-label="Brandon">
+          <svg viewBox="0 0 1000 200" aria-hidden="true">
+            <text y="197" fontSize="244" textLength="1000" lengthAdjust="spacingAndGlyphs">BRANDON</text>
+          </svg>
+        </h1>
         <div className="hero-collage" aria-hidden="true">
           <div className="collage-card collage-one collage-image"><img src="/home/home-varzenal.webp" alt="" /></div>
           <div className="collage-card collage-two collage-image"><img src="/home/home-more-is-more.webp" alt="" /></div>
