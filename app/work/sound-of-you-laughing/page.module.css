@@ -1,0 +1,29 @@
+.heading h1 {
+  font-size: min(6.5vw, 8rem);
+  line-height: .98;
+  text-wrap: balance;
+}
+
+.gallery {
+  background: black;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 3vw 0;
+}
+
+.gallery a {
+  width: min(33.333%, 1000px);
+  cursor: zoom-in;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 760px) {
+  .heading h1 { font-size: 13vw; }
+  .gallery a { width: 100%; }
+}

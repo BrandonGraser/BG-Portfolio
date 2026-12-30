@@ -32,7 +32,7 @@ export default function IllumitatiCaseStudy() {
       <SiteHeader />
       <section className="bayou-intro">
         <div className="bayou-heading">
-          <span>06 · Web design / interactive experience</span>
+          <span>07 · Web design / interactive experience</span>
           <h1>Illumitati</h1>
         </div>
         <div className="bayou-copy">

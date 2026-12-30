@@ -5,12 +5,12 @@ import SiteHeader from "../components/SiteHeader";
 const projects = [
   { number: "01", title: "Futurehood", type: "Brand identity / art direction", format: "landscape", href: "/work/futurehood", image: "/work/thumbnails/futurehood.jpg", alt: "Futurehood wordmark over a circle of joined hands" },
   { number: "02", title: '"COCOON" - Yeat', type: "EP cover / photo and video editing", format: "square", href: "/work/cocoon", image: "/work/cocoon/cover.png", alt: "Yeat’s COCOON EP cover with a figure pressing against a translucent surface" },
-  { number: "03", title: "The Bayou", type: "Social campaign / food photography", format: "portrait", href: "/work/the-bayou", image: "/work/the-bayou/chickn.png" },
-  { number: "04", title: "Polysynth", type: "Identity concept / campaign system", format: "square", href: "/work/polysynth", image: "/work/polysynth/work-thumbnail.png", alt: "Polysynth identity system with geometric P mark and oversized wordmark" },
-  { number: "05", title: "Bun Busterz", type: "Brand identity / restaurant experience", format: "square", href: "/work/bun-busterz", image: "/work/thumbnails/bun-busterz.webp", alt: "Bun Busterz logo on a black background" },
-  { number: "06", title: "Illumitati", type: "Web design / interactive experience", format: "landscape", href: "/work/illumitati", image: "/work/thumbnails/illumitati.webp", alt: "Illumitati website designed as a nostalgic computer desktop" },
-  { number: "07", title: "Veyra", type: "Brand identity / packaging system", format: "portrait", href: "/work/veyra", image: "/work/veyra/product-range.webp", alt: "Veyra haircare collection in colorful sculptural packaging" },
-  { number: "08", title: "Music Merchandise", type: "Apparel / production design", format: "wide" },
+  { number: "03", title: '"Sound of You Laughing" - ThxSoMch', type: "Music merchandise / apparel design", format: "square", href: "/work/sound-of-you-laughing", image: "/work/sound-of-you-laughing/cover.png", alt: "ThxSoMch cover art with white lettering over a close-up of an open mouth" },
+  { number: "04", title: "The Bayou", type: "Social campaign / food photography", format: "portrait", href: "/work/the-bayou", image: "/work/the-bayou/chickn.png" },
+  { number: "05", title: "Polysynth", type: "Identity concept / campaign system", format: "square", href: "/work/polysynth", image: "/work/polysynth/work-thumbnail.png", alt: "Polysynth identity system with geometric P mark and oversized wordmark" },
+  { number: "06", title: "Bun Busterz", type: "Brand identity / restaurant experience", format: "square", href: "/work/bun-busterz", image: "/work/thumbnails/bun-busterz.webp", alt: "Bun Busterz logo on a black background" },
+  { number: "07", title: "Illumitati", type: "Web design / interactive experience", format: "landscape", href: "/work/illumitati", image: "/work/thumbnails/illumitati.webp", alt: "Illumitati website designed as a nostalgic computer desktop" },
+  { number: "08", title: "Veyra", type: "Brand identity / packaging system", format: "portrait", href: "/work/veyra", image: "/work/veyra/product-range.webp", alt: "Veyra haircare collection in colorful sculptural packaging" },
   { number: "09", title: "Alamar", type: "Email campaigns / digital design", format: "portrait" },
   { number: "10", title: "Selected Identities", type: "Brand systems / identity", format: "landscape" },
 ];
