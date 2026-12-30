@@ -1,0 +1,47 @@
+.heading h1 {
+  font-size: min(8vw, 10rem);
+}
+
+.gallery {
+  width: min(94vw, 1672px);
+  margin: 3vw auto 6vw;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.gallery a {
+  display: block;
+  margin-top: 2vw;
+  cursor: zoom-in;
+}
+
+.caption {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8vw;
+  padding: clamp(48px, 7vw, 120px) 2vw 3vw;
+}
+
+.caption h2 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 5rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+
+.caption p {
+  margin: 0;
+  font-size: clamp(1rem, 1.35vw, 1.35rem);
+  line-height: 1.4;
+}
+
+@media (max-width: 760px) {
+  .heading h1 { font-size: 16vw; }
+  .caption { grid-template-columns: 1fr; gap: 20px; padding-bottom: 20px; }
+}

@@ -3,7 +3,7 @@ import Link from "next/link";
 import SiteHeader from "../components/SiteHeader";
 
 const projects = [
-  { number: "01", title: "Keystone Command Center", type: "Product design / internal systems", format: "landscape", href: "/work/keystone", image: "/work/thumbnails/keystone.webp", alt: "Keystone Command Center campaign analytics dashboard in a studio setting" },
+  { number: "01", title: "Futurehood", type: "Brand identity / art direction", format: "landscape", href: "/work/futurehood", image: "/work/thumbnails/futurehood.webp", alt: "Futurehood wordmark over a circle of joined hands" },
   { number: "02", title: "The Bayou", type: "Social campaign / food photography", format: "portrait", href: "/work/the-bayou", image: "/work/thumbnails/the-bayou.webp" },
   { number: "03", title: "Polysynth", type: "Identity concept / campaign system", format: "square", href: "/work/polysynth", image: "/work/thumbnails/polysynth.webp", alt: "Polysynth identity system with geometric P mark and oversized wordmark" },
   { number: "04", title: "Bun Busterz", type: "Brand identity / restaurant experience", format: "square", href: "/work/bun-busterz", image: "/work/thumbnails/bun-busterz.webp", alt: "Bun Busterz logo on a black background" },
