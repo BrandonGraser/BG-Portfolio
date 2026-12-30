@@ -12,31 +12,13 @@ export const metadata = {
   openGraph: { title, description, images: ["/work/futurehood/cover.webp"] },
 };
 
-const chapters = [
-  {
-    heading: "One letter ties four names together",
-    copy: "In each lowercase wordmark, the “h” in “hood” loops up like a handwritten signature. It gives the eye a familiar place to land, even as the length of the name changes. Helony carries that character into headlines, while Helvetica keeps longer passages easy to read.",
-    boards: [
-      ["wordmark", "The custom h in Futurehood and its four companion wordmarks, with headline and body type samples."],
-    ],
-  },
-  {
-    heading: "A color for each story",
-    copy: "Futurehood pairs charcoal with cream. Womanhood takes burgundy and pink, livelihood pairs green with pale yellow, neighborhood uses orange on lavender, and childhood brings pink to golden yellow. Up close, the sweeping lines break into tiny halftone dots.",
-    boards: [
-      ["palette", "Five color pairings with a continuous line running across the swatches."],
-      ["textures", "Four vertical posters with white wordmarks over enlarged, textured loops."],
-    ],
-  },
-  {
-    heading: "From a name badge to a billboard",
-    copy: "The photography moves between small gestures and public gatherings. A circle of hands fills the billboard, while a single cropped loop fits on a name badge. On the street, four posters hang side by side, each recognizable by color before the words come into focus.",
-    boards: [
-      ["community", "Photography references showing families, friends, neighborhood gatherings and marches."],
-      ["icons", "A grid of black pictograms including a house, a raised fist and groups of people, alternating with colorful brushstrokes."],
-      ["applications", "Mockups of a Futurehood billboard, Womanhood hoodie, event badge, protest sign and street posters."],
-    ],
-  },
+const boards = [
+  ["wordmark", "The custom h in Futurehood and its four companion wordmarks, with headline and body type samples."],
+  ["palette", "Five color pairings with a continuous line running across the swatches."],
+  ["textures", "Four vertical posters with white wordmarks over enlarged, textured loops."],
+  ["community", "Photography references showing families, friends, neighborhood gatherings and marches."],
+  ["icons", "A grid of black pictograms including a house, a raised fist and groups of people, alternating with colorful brushstrokes."],
+  ["applications", "Mockups of a Futurehood billboard, Womanhood hoodie, event badge, protest sign and street posters."],
 ];
 
 export default function FuturehoodCaseStudy() {
@@ -55,18 +37,10 @@ export default function FuturehoodCaseStudy() {
       </section>
       <div className={styles.gallery}>
         <Image src="/work/futurehood/cover.webp" alt="Futurehood. A better future starts with justice. Joined hands frame the cream logo." width={1920} height={1080} priority sizes="94vw" />
-        {chapters.map(({ heading, copy, boards }) => (
-          <section key={heading}>
-            <div className={styles.caption}>
-              <h2>{heading}</h2>
-              <p>{copy}</p>
-            </div>
-            {boards.map(([name, alt]) => (
-              <a key={name} href={`/work/futurehood/${name}.webp`} aria-label={`View full size. ${alt}`}>
-                <Image src={`/work/futurehood/${name}.webp`} alt={alt} width={1920} height={1080} sizes="94vw" />
-              </a>
-            ))}
-          </section>
+        {boards.map(([name, alt]) => (
+          <a key={name} href={`/work/futurehood/${name}.webp`} aria-label={`View full size. ${alt}`}>
+            <Image src={`/work/futurehood/${name}.webp`} alt={alt} width={1920} height={1080} sizes="94vw" />
+          </a>
         ))}
       </div>
       <div className="simple-footer"><span>© 2026 Brandon Graser</span><Link href="/work">Back to work</Link></div>
