@@ -1,6 +1,4 @@
 .heading h1 { font-size: min(9vw, 11rem); line-height: .91; }
-.heading + div small { display: block; color: #605d58; line-height: 1.45; }
-.heading + div a { text-decoration: underline; }
 .work {
   --pine: #00373d;
   --cream: #faf6ec;

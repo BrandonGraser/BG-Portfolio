@@ -34,7 +34,6 @@ export default function DesertHorizons() {
         <div className="bayou-copy">
           <p>I led creative development for the first marketing campaign at Desert Horizons, a private golf and country club in Indian Wells, California. I designed digital ads, pitch decks, and promotional materials for prospective members.</p>
           <p>The course makes a strong first impression. I wanted people to picture the rest of their day here, too. I paired wide views of the valley with closer glimpses of club life, using the colors of the club’s striped sun to tie the pieces together.</p>
-          <small>Campaign layouts recreated for this portfolio using the logo and photography from <a href="https://deserthorizons.org/">Desert Horizons</a>.</small>
         </div>
       </section>
       <div className={styles.work}>
