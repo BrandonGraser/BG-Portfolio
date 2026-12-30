@@ -17,7 +17,7 @@ nav a:hover, .footer-row a:hover { border-color:currentColor; }
 .eyebrow-row { font-family:"Archivo Variable","Helvetica Neue",Helvetica,Arial,sans-serif; font-size:16px; font-weight:400; letter-spacing:normal; line-height:normal; }
 .hero h1 { margin:30px 0 0; font-family:Impact,"Arial Narrow",sans-serif; font-weight:900; letter-spacing:-.037em; }
 .hero h1 svg { display:block; width:100%; fill:currentColor; overflow:visible; }
-.hero-collage { position:relative; margin:-1vw -3.2vw 0; height:44vw; pointer-events:none; }
+.hero-collage { position:relative; margin:-6vw -3.2vw 0; height:44vw; pointer-events:none; }
 .collage-card { position:absolute; z-index:3; overflow:hidden; box-shadow:0 18px 42px rgba(15,10,8,.12); background:#d8d4cc; border:1px solid rgba(22,19,18,.25); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; color:#66615b; text-transform:uppercase; letter-spacing:.14em; transform:rotate(var(--rotate)); }
 .collage-card:nth-child(2n) { background:#cbc7bf; }
 .collage-card:nth-child(3n) { background:#e3dfd7; }
@@ -121,7 +121,7 @@ footer>span { font-size:12px; }.email { display:block; font-size:clamp(6rem,17vw
 @media (max-width:760px) {
   .hero h1 { margin-top:24px; }
   .eyebrow-row { font-size:clamp(12px,3.6vw,16px); }
-  .hero-collage { margin-top:4vw; height:146vw; }
+  .hero-collage { margin-top:-4vw; height:146vw; }
   .collage-one { width:35vw; left:3vw; top:10vw; }
   .collage-two { width:53vw; left:22vw; top:37vw; }
   .collage-three { width:35vw; left:4vw; top:69vw; }
