@@ -1,3 +1,4 @@
+import { projectYears } from "../years";
 import Image from "next/image";
 import Link from "next/link";
 import SiteHeader from "../../components/SiteHeader";
@@ -30,7 +31,7 @@ export default function SoundOfYouLaughing() {
       <SiteHeader />
       <section className="bayou-intro">
         <div className={`bayou-heading ${styles.heading}`}>
-          <span>03 · Music merchandise / apparel design</span>
+          <span>03 · {projectYears["/work/sound-of-you-laughing"]} · Music merchandise / apparel design</span>
           <h1>{projectName}</h1>
         </div>
         <div className="bayou-copy">

@@ -1,3 +1,4 @@
+import { projectYears } from "./years";
 import Image from "next/image";
 import Link from "next/link";
 import SiteHeader from "../components/SiteHeader";
@@ -25,7 +26,7 @@ export default function WorkPage() {
             {project.image ? (
               <Link className="tile-project-link" href={project.href ?? "/work"} aria-label={`View ${project.title} case study`}>
                 <Image className="tile-project-image" src={project.image} alt={project.alt ?? `${project.title} project cover`} fill priority={index === 0} unoptimized />
-                <div className="tile-caption"><span>{project.number}</span><h1>{project.title}</h1><p>{project.type}</p></div>
+                <div className="tile-caption"><span>{project.number}{project.href && projectYears[project.href] && ` · ${projectYears[project.href]}`}</span><h1>{project.title}</h1><p>{project.type}</p></div>
               </Link>
             ) : (
               <><div className="tile-placeholder" role="img" aria-label={`${project.title} image placeholder`}><span>Image placeholder</span><small>{project.format}</small></div><div className="tile-caption"><span>{project.number}</span><h1>{project.title}</h1><p>{project.type}</p></div></>

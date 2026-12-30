@@ -1,3 +1,4 @@
+import { projectYears } from "../years";
 import Image from "next/image";
 import Link from "next/link";
 import SiteHeader from "../../components/SiteHeader";
@@ -24,7 +25,7 @@ export default function CocoonCaseStudy() {
       <SiteHeader />
       <section className="bayou-intro">
         <div className={`bayou-heading ${styles.heading}`}>
-          <span>02 · EP cover / photo and video editing</span>
+          <span>02 · {projectYears["/work/cocoon"]} · EP cover / photo and video editing</span>
           <h1>{projectName}</h1>
         </div>
         <div className="bayou-copy">

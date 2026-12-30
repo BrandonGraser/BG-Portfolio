@@ -1,3 +1,4 @@
+import { projectYears } from "../years";
 import type { Metadata } from "next";
 import Image from "next/image";
 import SiteHeader from "../../components/SiteHeader";
@@ -24,7 +25,7 @@ export default function BayouCaseStudy() {
       <SiteHeader />
       <section className="bayou-intro">
         <div className="bayou-heading">
-          <span>05 · Social campaign / food photography</span>
+          <span>05 · {projectYears["/work/the-bayou"]} · Social campaign / food photography</span>
           <h1>The Bayou</h1>
         </div>
         <div className="bayou-copy">

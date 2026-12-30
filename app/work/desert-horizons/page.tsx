@@ -1,3 +1,4 @@
+import { projectYears } from "../years";
 import Image from "next/image";
 import Link from "next/link";
 import SiteHeader from "../../components/SiteHeader";
@@ -28,7 +29,7 @@ export default function DesertHorizons() {
       <SiteHeader />
       <section className="bayou-intro">
         <div className={`bayou-heading ${styles.heading}`}>
-          <span>04 · Campaign branding / art direction</span>
+          <span>04 · {projectYears["/work/desert-horizons"]} · Campaign branding / art direction</span>
           <h1>Desert<br />Horizons</h1>
         </div>
         <div className="bayou-copy">

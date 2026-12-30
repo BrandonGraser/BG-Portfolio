@@ -1,3 +1,4 @@
+import { projectYears } from "../years";
 import Image from "next/image";
 import Link from "next/link";
 import SiteHeader from "../../components/SiteHeader";
@@ -27,7 +28,7 @@ export default function FuturehoodCaseStudy() {
       <SiteHeader />
       <section className="bayou-intro">
         <div className={`bayou-heading ${styles.heading}`}>
-          <span>01 · Brand identity / art direction</span>
+          <span>01 · {projectYears["/work/futurehood"]} · Brand identity / art direction</span>
           <h1>Futurehood</h1>
         </div>
         <div className="bayou-copy">
