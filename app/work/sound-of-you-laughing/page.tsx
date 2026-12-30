@@ -10,7 +10,7 @@ const description = "Five merchandise designs for ThxSoMch’s Sound of You Laug
 export const metadata = {
   title,
   description,
-  openGraph: { title, description, images: ["/work/sound-of-you-laughing/cover.png"] },
+  openGraph: { title, description, images: ["/work/sound-of-you-laughing/cover.jpg"] },
 };
 
 const garments = [
